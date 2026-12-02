@@ -65,9 +65,11 @@ npm run build
 
 Before submitting, record the tools actually used and the decisions you personally made:
 
-- AI development tools used: [fill in]
-- Architectural decisions made personally: [fill in]
-- Implementation decisions made personally: [fill in]
+- AI development tools used: VS code - with co-pilot
+- Architectural decisions made personally: I chose SQLite to keep relational storage simple to run locally. I selected Gemini for document analysis, with the API key supplied through environment configuration rather than hard-coded. I scoped uploads to PDF and TXT, and required findings to distinguish extracted facts from AI interpretations and include citations to their source documents. This keeps the results traceable and makes the analysis easier to verify.
+- Implementation decisions made personally: I chose to validate files on the server, enforce upload limits, and extract each document separately so their sources remain distinct. I structured Gemini’s response into extracted facts and interpretations, then checked citations against the extracted text. I used SQLite transactions to save each analysis with its documents and findings, and added a PDF export so results can be reviewed and shared. I used AI assistance during implementation and reviewed the resulting design.
+
+
 
 ## Security considerations and productionisation
 
