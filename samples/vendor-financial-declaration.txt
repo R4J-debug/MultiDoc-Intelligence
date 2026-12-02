@@ -1,0 +1,13 @@
+FICTIONAL VENDOR FINANCIAL DECLARATION
+
+Synthetic test data only. Every organization, address, amount, and identifier below is invented.
+
+Legal name: Blue Lantern Automation Cooperative
+Registered address: 80 Juniper Loop, Example Borough
+Registration ID: DEMO-BL-9072
+Technology licence: DEMO-TECH-221
+Financial year: 2025
+Annual revenue: $854,000
+Employee count: [not supplied]
+Outstanding liability: $12,400, due 31 May 2026
+Business activity: industrial automation software

@@ -1,0 +1,11 @@
+FICTIONAL COMPANY PROFILE
+
+For software exercise use only. All people, organizations, addresses, amounts, and identifiers in this sample are invented.
+
+Company name: Northstar Orchard Labs
+Registered address: 18 Paper Lantern Road, Sampleton
+Licence number: DEMO-4817
+Reporting period: 1 January 2025 to 31 December 2025
+Annual revenue: $1,200,000
+Staff count: 12
+Declared business activity: software prototyping

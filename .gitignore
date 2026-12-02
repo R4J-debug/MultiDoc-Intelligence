@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-server/
+.env
+data/
+Analysis-records/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
