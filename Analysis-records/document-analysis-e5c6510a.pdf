@@ -1,0 +1,896 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 6903
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 10 Tf
+11.5 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 790.8663779527558972 Td
+(Document Intelligence Workbench) Tj
+ET
+BT
+/F2 20 Tf
+23. TL
+0.094 0.125 0.184 rg
+51.0236220472441033 777.2600787401574962 Td
+(Analysis report) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.392 0.455 0.545 rg
+51.0236220472441033 750.0474803149605805 Td
+(Analysis ID: e5c6510a-5fd5-46e8-9ccc-99a93480eda4) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 723.6285826771653547 Td
+(Instruction) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 707.3010236220472962 Td
+(Compare names, addresses, registration and licence IDs, revenue, employee counts, and liabilities. Report) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 693.6947244094487814 Td
+(conflicts and missing information with citations.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 668.7498425196849894 Td
+(Documents) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 652.4222834645669309 Td
+(- vendor-due-diligence-report.pdf \(application/pdf, 477 characters\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 638.8159842519685299 Td
+(- vendor-financial-declaration.txt \(text/plain, 489 characters\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 625.2096850393701288 Td
+(- vendor-onboarding-application.txt \(text/plain, 476 characters\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 611.6033858267717278 Td
+(- vendor-supporting-schedule.pdf \(application/pdf, 475 characters\)) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 583.8238582677165596 Td
+(Findings) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 556.2711023622048288 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 544.0254330708661428 Td
+(Legal Names Reported) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 527.6978740157480843 Td
+(Most documents report the legal name as Blue Lantern Automation Cooperative, while the supporting schedule) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 514.0915748031495696 Td
+(reports it as Blue Lantern Automated Cooperative.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 500.4852755905511685 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 488.2396062992125962 Td
+(vendor-due-diligence-report.pdf: "Legal name: Blue Lantern Automation Cooperative") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 475.9939370078740239 Td
+(vendor-supporting-schedule.pdf: "Legal name: Blue Lantern Automated Cooperative") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 455.2443307086614368 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 442.9986614173228645 Td
+(Registered Addresses Reported) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 426.6711023622047492 Td
+(Most documents state the registered address is 8 Juniper Loop, while the financial declaration states 80 Juniper) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 413.0648031496062913 Td
+(Loop.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 399.4585039370078334 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 387.212834645669318 Td
+(vendor-due-diligence-report.pdf: "Registered address: 8 Juniper Loop, Example Borough") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 374.9671653543307457 Td
+(vendor-financial-declaration.txt: "Registered address: 80 Juniper Loop, Example Borough") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 354.2175590551181585 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 341.9718897637795862 Td
+(Registration IDs) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 325.6443307086615278 Td
+(All documents consistently report the registration ID as DEMO-BL-9072.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 312.038031496063013 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 299.7923622047244407 Td
+(vendor-due-diligence-report.pdf: "Registration ID: DEMO-BL-9072") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 287.5466929133858685 Td
+(vendor-financial-declaration.txt: "Registration ID: DEMO-BL-9072") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 266.7970866141732813 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 254.551417322834709 Td
+(Technology Licences) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 238.2238582677166505 Td
+(Most documents report the technology licence as DEMO-TECH-221, whereas the supporting schedule reports it) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 224.6175590551182495 Td
+(as DEMO-TECH-212.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 211.0112598425197348 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 198.7655905511811625 Td
+(vendor-due-diligence-report.pdf: "Technology licence: DEMO-TECH-221") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 186.5199212598425902 Td
+(vendor-supporting-schedule.pdf: "Technology licence: DEMO-TECH-212") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 165.770314960630003 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 153.5246456692914307 Td
+(Annual Revenues) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 137.1970866141733723 Td
+(Annual revenue is reported as $845,000 in some documents and $854,000 in others.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 123.5907874015749712 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 111.3451181102363989 Td
+(vendor-due-diligence-report.pdf: "Annual revenue: $845,000") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 99.0994488188978266 Td
+(vendor-financial-declaration.txt: "Annual revenue: $854,000") Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+503.6163779527558404 22.6771653543306684 Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 7081
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 790.8663779527558972 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 778.6207086614173249 Td
+(Employee Counts) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 762.2931496062991528 Td
+(Employee count is reported as 8 in multiple sources, and explicitly noted as not supplied in the financial) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 748.6868503937007517 Td
+(declaration.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 735.0805511811023507 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 722.8348818897637784 Td
+(vendor-due-diligence-report.pdf: "Employee count: 8") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 710.5892125984252061 Td
+(vendor-financial-declaration.txt: "Employee count: [not supplied]") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 689.839606299212619 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 677.5939370078740467 Td
+(Outstanding Liabilities) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 661.2663779527558745 Td
+(All documents uniformly report an outstanding liability of $12,400 due 31 May 2026.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 647.6600787401574735 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 635.4144094488187875 Td
+(vendor-due-diligence-report.pdf: "Outstanding liability: $12,400, due 31 May 2026") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 623.1687401574803289 Td
+(vendor-financial-declaration.txt: "Outstanding liability: $12,400, due 31 May 2026") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 602.4191338582677417 Td
+(DISCREPANCY | INTERPRETATION) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 590.1734645669291695 Td
+(Discrepancy in Legal Name) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 573.8459055118109973 Td
+(The vendor supporting schedule uses 'Automated' instead of 'Automation' in the legal name compared to the) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 560.2396062992125962 Td
+(other documents.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 546.6333070866141952 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 534.3876377952756229 Td
+(vendor-due-diligence-report.pdf: "Legal name: Blue Lantern Automation Cooperative") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 522.1419685039370506 Td
+(vendor-supporting-schedule.pdf: "Legal name: Blue Lantern Automated Cooperative") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 501.3923622047244066 Td
+(DISCREPANCY | INTERPRETATION) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 489.1466929133858912 Td
+(Discrepancy in Registered Address) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 472.8191338582677758 Td
+(The vendor financial declaration lists the address number as 80 Juniper Loop, whereas the due diligence report) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 459.212834645669318 Td
+(and onboarding application list it as 8 Juniper Loop.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 445.6065354330708601 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 433.3608661417322878 Td
+(vendor-due-diligence-report.pdf: "Registered address: 8 Juniper Loop, Example Borough") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 421.1151968503937155 Td
+(vendor-financial-declaration.txt: "Registered address: 80 Juniper Loop, Example Borough") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 400.3655905511811284 Td
+(DISCREPANCY | INTERPRETATION) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 388.1199212598426129 Td
+(Discrepancy in Technology Licence ID) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 371.7923622047244976 Td
+(The vendor supporting schedule cites licence DEMO-TECH-212, while the other documents cite) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 358.1860629921260397 Td
+(DEMO-TECH-221.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 344.5797637795275818 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 332.3340944881890096 Td
+(vendor-due-diligence-report.pdf: "Technology licence: DEMO-TECH-221") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 320.0884251968504941 Td
+(vendor-supporting-schedule.pdf: "Technology licence: DEMO-TECH-212") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 299.338818897637907 Td
+(DISCREPANCY | INTERPRETATION) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 287.0931496062993347 Td
+(Discrepancy in Annual Revenue) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 270.7655905511812762 Td
+(There is a flipped digit conflict for annual revenue between $845,000 and $854,000 across the documents.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 257.1592913385827615 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 244.9136220472441892 Td
+(vendor-due-diligence-report.pdf: "Annual revenue: $845,000") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 232.6679527559056169 Td
+(vendor-financial-declaration.txt: "Annual revenue: $854,000") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 211.9183464566930297 Td
+(MISSING | INTERPRETATION) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 199.6726771653544574 Td
+(Missing Employee Count) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 183.3451181102363989 Td
+(The vendor financial declaration fails to supply the employee count value.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 169.7388188976378842 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 157.4931496062994256 Td
+(vendor-financial-declaration.txt: "Employee count: [not supplied]") Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+503.6163779527558404 22.6771653543306684 Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261202215727+05'30')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000014377 00000 n 
+0000016202 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000007107 00000 n 
+0000007244 00000 n 
+0000014440 00000 n 
+0000014565 00000 n 
+0000014695 00000 n 
+0000014828 00000 n 
+0000014966 00000 n 
+0000015090 00000 n 
+0000015219 00000 n 
+0000015351 00000 n 
+0000015487 00000 n 
+0000015615 00000 n 
+0000015742 00000 n 
+0000015871 00000 n 
+0000016004 00000 n 
+0000016106 00000 n 
+0000016452 00000 n 
+0000016538 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <2D2F9837A7181ACAB2D113C8A1EC57E1> <2D2F9837A7181ACAB2D113C8A1EC57E1> ]
+>>
+startxref
+16642
+%%EOF

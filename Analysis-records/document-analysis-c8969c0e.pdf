@@ -1,0 +1,714 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 6841
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 10 Tf
+11.5 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 790.8663779527558972 Td
+(Document Intelligence Workbench) Tj
+ET
+BT
+/F2 20 Tf
+23. TL
+0.094 0.125 0.184 rg
+51.0236220472441033 777.2600787401574962 Td
+(Analysis report) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.392 0.455 0.545 rg
+51.0236220472441033 750.0474803149605805 Td
+(Analysis ID: c8969c0e-5e27-4e78-91a1-f0723b4a5348) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 723.6285826771653547 Td
+(Instruction) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 707.3010236220472962 Td
+(Compare the documents, identify discrepancies and list missing information.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 682.3561417322835041 Td
+(Documents) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 666.0285826771653319 Td
+(- fictional-company-profile.txt \(text/plain, 422 characters\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 652.4222834645669309 Td
+(- fictional-supporting-statement.txt \(text/plain, 459 characters\)) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 624.6427559055118763 Td
+(Findings) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 597.0900000000000318 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 584.8443307086614595 Td
+(Company Name) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 568.5167716535432874 Td
+(The company name is listed as Northstar Orchard Labs in the profile and North Star Orchard Laboratory in the) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 554.9104724409448863 Td
+(supporting statement.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 541.3041732283464853 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 529.0585039370077993 Td
+(fictional-company-profile.txt: "Company name: Northstar Orchard Labs") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 516.812834645669227 Td
+(fictional-supporting-statement.txt: "Company name: North Star Orchard Laboratory") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 496.0632283464566967 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 483.8175590551181813 Td
+(Addresses) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 467.4900000000000659 Td
+(The registered address in the profile is 18 Paper Lantern Road, while the operating address in the supporting) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 453.8837007874016081 Td
+(statement is 81 Paper Lantern Road.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 440.2774015748031502 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 428.0317322834645779 Td
+(fictional-company-profile.txt: "Registered address: 18 Paper Lantern Road, Sampleton") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 415.7860629921260056 Td
+(fictional-supporting-statement.txt: "Operating address: 81 Paper Lantern Road, Sampleton") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 395.0364566929134185 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 382.790787401574903 Td
+(Licence Number and Reporting Period) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 366.4632283464567877 Td
+(Both documents share the same licence number and reporting period.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 352.8569291338583298 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 340.6112598425197575 Td
+(fictional-company-profile.txt: "Licence number: DEMO-4817) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 328.3655905511811852 Td
+(Reporting period: 1 January 2025 to 31 December 2025") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 316.1199212598426129 Td
+(fictional-supporting-statement.txt: "Licence number: DEMO-4817) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 303.8742519685040406 Td
+(Reporting period: 1 January 2025 to 31 December 2025") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 283.1246456692914535 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 270.8789763779528812 Td
+(Annual Revenue) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 254.5514173228348227 Td
+(The annual revenue is reported as $1,200,000 in the profile and $1,020,000 in the supporting statement.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 240.9451181102364217 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 228.6994488188978494 Td
+(fictional-company-profile.txt: "Annual revenue: $1,200,000") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 216.4537795275592771 Td
+(fictional-supporting-statement.txt: "Annual revenue: $1,020,000") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 195.7041732283466899 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 183.4585039370081176 Td
+(Staff Count) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 167.1309448818900592 Td
+(The staff count is 12 in the company profile and explicitly stated as not provided in the supporting statement.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 153.5246456692915444 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 141.2789763779529721 Td
+(fictional-company-profile.txt: "Staff count: 12") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 129.0333070866143999 Td
+(fictional-supporting-statement.txt: "Staff count: not provided") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 108.2837007874019264 Td
+(FACT | EXTRACTED) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 96.0380314960633541 Td
+(Declared Business Activity) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+503.6163779527558404 22.6771653543306684 Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 3137
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 790.8663779527558972 Td
+(The profile declares software prototyping, whereas the supporting statement declares software prototyping and) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 777.2600787401574962 Td
+(consultancy.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 763.6537795275589815 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 751.4081102362204092 Td
+(fictional-company-profile.txt: "Declared business activity: software prototyping") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 739.1624409448818369 Td
+(fictional-supporting-statement.txt: "Declared business activity: software prototyping and consultancy") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 718.4128346456692498 Td
+(DISCREPANCY | INTERPRETATION) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 706.1671653543306775 Td
+(Name and Address Discrepancies) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 689.839606299212619 Td
+(There are minor discrepancies in the company name spelling and a transposition of digits in the street address) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 676.2333070866141043 Td
+(number between the two documents.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 662.6270078740157032 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 650.3813385826771309 Td
+(fictional-company-profile.txt: "Company name: Northstar Orchard Labs) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 638.1356692913385587 Td
+(Registered address: 18 Paper Lantern Road, Sampleton") Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 625.8899999999999864 Td
+(fictional-supporting-statement.txt: "Company name: North Star Orchard Laboratory) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 613.6443307086614141 Td
+(Operating address: 81 Paper Lantern Road, Sampleton") Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.192 0.341 0.835 rg
+51.0236220472441033 592.8947244094488269 Td
+(MISSING | INTERPRETATION) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 580.6490551181102546 Td
+(Missing Staff Count) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 564.3214960629920824 Td
+(The supporting statement explicitly marks the staff count as not provided.) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.094 0.125 0.184 rg
+51.0236220472441033 550.7151968503937951 Td
+(Evidence citations) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.278 0.333 0.412 rg
+51.0236220472441033 538.4695275590552228 Td
+(fictional-supporting-statement.txt: "Staff count: not provided") Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+503.6163779527558404 22.6771653543306684 Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261202215138+05'30')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000010371 00000 n 
+0000012196 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000007045 00000 n 
+0000007182 00000 n 
+0000010434 00000 n 
+0000010559 00000 n 
+0000010689 00000 n 
+0000010822 00000 n 
+0000010960 00000 n 
+0000011084 00000 n 
+0000011213 00000 n 
+0000011345 00000 n 
+0000011481 00000 n 
+0000011609 00000 n 
+0000011736 00000 n 
+0000011865 00000 n 
+0000011998 00000 n 
+0000012100 00000 n 
+0000012446 00000 n 
+0000012532 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <A90ACF5AB8CE75063E833BDF24F2C585> <A90ACF5AB8CE75063E833BDF24F2C585> ]
+>>
+startxref
+12636
+%%EOF
